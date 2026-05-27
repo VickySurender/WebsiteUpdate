@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mayra Transport AI — quotes, phone, email, and WhatsApp support.">
+  <title>Contact | Mayra Transport AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <main>
+    <section class="page-hero page-hero--compact">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Book transport or ask for an AI quote.</h1>
+    </section>
+
+    <section class="contact-page section">
+      <div class="contact-cards">
+        <article class="contact-card">
+          <h3>Phone</h3>
+          <p><a href="tel:+919015177475">+91 90151 77475</a></p>
+        </article>
+        <article class="contact-card">
+          <h3>Email</h3>
+          <p><a href="mailto:contact@mayratransport.in">contact@mayratransport.in</a></p>
+        </article>
+        <article class="contact-card">
+          <h3>WhatsApp</h3>
+          <p><a href="https://wa.me/919015177475" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+        </article>
+        <article class="contact-card">
+          <h3>Location</h3>
+          <p>Maharashtra, India</p>
+        </article>
+      </div>
+
+      <form class="quote-form glass-panel" id="quoteForm">
+        <div class="section-heading">
+          <p class="eyebrow">AI quote builder</p>
+          <h2>Describe the load and let the system prepare the next move.</h2>
+        </div>
+        <div class="form-grid">
+          <label>Full Name<input type="text" name="name" placeholder="Your name" autocomplete="name" required></label>
+          <label>Mobile Number<input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel" inputmode="tel" required></label>
+          <label>Pickup Address<input type="text" name="pickup" placeholder="Bhiwandi, warehouse road" autocomplete="street-address" required></label>
+          <label>Delivery Address<input type="text" name="delivery" placeholder="Pune, industrial area" autocomplete="shipping street-address" required></label>
+          <label class="full">Load Details<textarea name="details" placeholder="Material, weight, vehicle type, date" autocomplete="off"></textarea></label>
+        </div>
+        <button class="btn primary" type="submit">Submit Request</button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </section>
+  </main>
+  <script src="layout.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

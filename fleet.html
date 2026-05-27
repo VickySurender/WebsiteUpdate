@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mayra Transport AI fleet — LCV, container, open body, and trailer vehicles.">
+  <title>Fleet | Mayra Transport AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="fleet">
+  <main>
+    <section class="page-hero page-hero--compact">
+      <p class="eyebrow">Fleet intelligence</p>
+      <h1>Choose vehicles with smarter utilization signals.</h1>
+    </section>
+
+    <section class="fleet" id="fleet">
+      <div>
+        <h2>Connected vehicle types</h2>
+        <p>
+          Choose from LCV, container, open body, trailer, and project vehicles.
+          Each trip can include route scoring, dispatch priority, driver coordination,
+          and loading updates.
+        </p>
+      </div>
+      <div class="fleet-list">
+        <button class="fleet-option active" type="button" data-fleet="AI recommends LCV trucks for dense city lanes and short-distance cargo.">LCV / LPT</button>
+        <button class="fleet-option" type="button" data-fleet="AI recommends container trucks for protected box movement and packed goods.">Container</button>
+        <button class="fleet-option" type="button" data-fleet="AI recommends open body trucks for industrial material and large consignments.">Open Body</button>
+        <button class="fleet-option" type="button" data-fleet="AI recommends trailers for oversized, heavy, and project logistics loads.">Trailer</button>
+      </div>
+      <p class="fleet-note" id="fleetNote">AI recommends LCV trucks for dense city lanes and short-distance cargo.</p>
+    </section>
+  </main>
+  <script src="layout.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
